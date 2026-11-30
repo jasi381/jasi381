@@ -2,17 +2,17 @@
   <rect width="460" height="179" rx="10" fill="#0A0E14" stroke="#1B2430" stroke-width="1"/>
   <text x="25" y="36" fill="#2ECC71" font-size="18" font-weight="600" font-family="'Segoe UI',Ubuntu,sans-serif">Most Used Languages</text>
   <rect x="25" y="55" width="410" height="8" rx="4" fill="#1B2430"/>
-    <rect x="25" y="55" width="279.45111540262656" height="8" rx="1.5" fill="#A97BFF"/>
-    <rect x="304.45111540262656" y="55" width="35.046521731322585" height="8" rx="1.5" fill="#8B8B8B"/>
-    <rect x="339.4976371339491" y="55" width="29.089022238983077" height="8" rx="1.5" fill="#E34C26"/>
-    <rect x="368.5866593729322" y="55" width="25.766840169137282" height="8" rx="1.5" fill="#3572A5"/>
-    <rect x="394.35349954206947" y="55" width="20.5662935534715" height="8" rx="1.5" fill="#B07219"/>
-    <rect x="414.91979309554097" y="55" width="11.619354090085908" height="8" rx="1.5" fill="#00ADD8"/>
+    <rect x="25" y="55" width="277.3147761967934" height="8" rx="1.5" fill="#A97BFF"/>
+    <rect x="302.3147761967934" y="55" width="34.77859917071718" height="8" rx="1.5" fill="#8B8B8B"/>
+    <rect x="337.0933753675106" y="55" width="28.866643385425967" height="8" rx="1.5" fill="#E34C26"/>
+    <rect x="365.96001875293655" y="55" width="28.70421389314322" height="8" rx="1.5" fill="#3572A5"/>
+    <rect x="394.66423264607977" y="55" width="20.40906899140936" height="8" rx="1.5" fill="#B07219"/>
+    <rect x="415.0733016374891" y="55" width="11.530526812895248" height="8" rx="1.5" fill="#00ADD8"/>
 
     <g transform="translate(25, 89)">
       <circle cx="6" cy="6" r="6" fill="#A97BFF"/>
       <text x="18" y="10" fill="#7D8590" font-size="12" font-family="'Segoe UI',Ubuntu,sans-serif">Kotlin</text>
-      <text x="130" y="10" fill="#E6EDF3" font-size="12" font-weight="600" font-family="'Segoe UI',Ubuntu,sans-serif">68.2%</text>
+      <text x="130" y="10" fill="#E6EDF3" font-size="12" font-weight="600" font-family="'Segoe UI',Ubuntu,sans-serif">67.6%</text>
     </g>
     <g transform="translate(230, 89)">
       <circle cx="6" cy="6" r="6" fill="#8B8B8B"/>
@@ -22,12 +22,12 @@
     <g transform="translate(25, 117)">
       <circle cx="6" cy="6" r="6" fill="#E34C26"/>
       <text x="18" y="10" fill="#7D8590" font-size="12" font-family="'Segoe UI',Ubuntu,sans-serif">HTML</text>
-      <text x="130" y="10" fill="#E6EDF3" font-size="12" font-weight="600" font-family="'Segoe UI',Ubuntu,sans-serif">7.1%</text>
+      <text x="130" y="10" fill="#E6EDF3" font-size="12" font-weight="600" font-family="'Segoe UI',Ubuntu,sans-serif">7.0%</text>
     </g>
     <g transform="translate(230, 117)">
       <circle cx="6" cy="6" r="6" fill="#3572A5"/>
       <text x="18" y="10" fill="#7D8590" font-size="12" font-family="'Segoe UI',Ubuntu,sans-serif">Python</text>
-      <text x="130" y="10" fill="#E6EDF3" font-size="12" font-weight="600" font-family="'Segoe UI',Ubuntu,sans-serif">6.3%</text>
+      <text x="130" y="10" fill="#E6EDF3" font-size="12" font-weight="600" font-family="'Segoe UI',Ubuntu,sans-serif">7.0%</text>
     </g>
     <g transform="translate(25, 145)">
       <circle cx="6" cy="6" r="6" fill="#B07219"/>
