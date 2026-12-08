@@ -2,12 +2,12 @@
   <rect width="460" height="179" rx="10" fill="#0A0E14" stroke="#1B2430" stroke-width="1"/>
   <text x="25" y="36" fill="#2ECC71" font-size="18" font-weight="600" font-family="'Segoe UI',Ubuntu,sans-serif">Most Used Languages</text>
   <rect x="25" y="55" width="410" height="8" rx="4" fill="#1B2430"/>
-    <rect x="25" y="55" width="295.0489064369508" height="8" rx="1.5" fill="#A97BFF"/>
-    <rect x="320.0489064369508" y="55" width="29.392801915534697" height="8" rx="1.5" fill="#8B8B8B"/>
-    <rect x="349.4417083524855" y="55" width="27.072533179942265" height="8" rx="1.5" fill="#3572A5"/>
-    <rect x="376.5142415324277" y="55" width="24.396368779240536" height="8" rx="1.5" fill="#E34C26"/>
-    <rect x="400.9106103116683" y="55" width="17.248530316024414" height="8" rx="1.5" fill="#B07219"/>
-    <rect x="418.1591406276927" y="55" width="9.744914938338004" height="8" rx="1.5" fill="#00ADD8"/>
+    <rect x="25" y="55" width="295.03376894299726" height="8" rx="1.5" fill="#A97BFF"/>
+    <rect x="320.03376894299726" y="55" width="29.386775802191575" height="8" rx="1.5" fill="#8B8B8B"/>
+    <rect x="349.4205447451888" y="55" width="27.066982768181703" height="8" rx="1.5" fill="#3572A5"/>
+    <rect x="376.48752751337054" y="55" width="24.430071806241006" height="8" rx="1.5" fill="#E34C26"/>
+    <rect x="400.91759931961155" y="55" width="17.244994021696797" height="8" rx="1.5" fill="#B07219"/>
+    <rect x="418.16259334130837" y="55" width="9.742917035514509" height="8" rx="1.5" fill="#00ADD8"/>
 
     <g transform="translate(25, 89)">
       <circle cx="6" cy="6" r="6" fill="#A97BFF"/>
